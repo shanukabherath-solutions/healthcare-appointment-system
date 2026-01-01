@@ -1,0 +1,132 @@
+{
+  "cod": "200",
+  "message": 0,
+  "cnt": 4,
+  "list": [
+    {
+      "dt": 1765378800,
+      "main": {
+        "temp": 298.53,
+        "feels_like": 299.24,
+        "temp_min": 298.53,
+        "temp_max": 298.68,
+        "pressure": 1012,
+        "sea_level": 1012,
+        "grnd_level": 1012,
+        "humidity": 81,
+        "temp_kf": -0.15
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04n"
+        }
+      ],
+      "clouds": { "all": 100 },
+      "wind": { "speed": 3.54, "deg": 350, "gust": 4.46 },
+      "visibility": 10000,
+      "pop": 0,
+      "sys": { "pod": "n" },
+      "dt_txt": "2025-12-10 150000"
+    },
+    {
+      "dt": 1765389600,
+      "main": {
+        "temp": 298.39,
+        "feels_like": 299.14,
+        "temp_min": 298.35,
+        "temp_max": 298.39,
+        "pressure": 1012,
+        "sea_level": 1012,
+        "grnd_level": 1011,
+        "humidity": 83,
+        "temp_kf": 0.04
+      },
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain",
+          "description": "light rain",
+          "icon": "10n"
+        }
+      ],
+      "clouds": { "all": 100 },
+      "wind": { "speed": 3.35, "deg": 334, "gust": 4.43 },
+      "visibility": 10000,
+      "pop": 0.2,
+      "rain": { "3h": 0.16 },
+      "sys": { "pod": "n" },
+      "dt_txt": "2025-12-10 180000"
+    },
+    {
+      "dt": 1765400400,
+      "main": {
+        "temp": 297.77,
+        "feels_like": 298.56,
+        "temp_min": 297.77,
+        "temp_max": 297.77,
+        "pressure": 1010,
+        "sea_level": 1010,
+        "grnd_level": 1009,
+        "humidity": 87,
+        "temp_kf": 0
+      },
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain",
+          "description": "light rain",
+          "icon": "10n"
+        }
+      ],
+      "clouds": { "all": 96 },
+      "wind": { "speed": 3.29, "deg": 328, "gust": 4.78 },
+      "visibility": 9297,
+      "pop": 0.97,
+      "rain": { "3h": 1.88 },
+      "sys": { "pod": "n" },
+      "dt_txt": "2025-12-10 210000"
+    },
+    {
+      "dt": 1765411200,
+      "main": {
+        "temp": 297.71,
+        "feels_like": 298.49,
+        "temp_min": 297.71,
+        "temp_max": 297.71,
+        "pressure": 1011,
+        "sea_level": 1011,
+        "grnd_level": 1010,
+        "humidity": 87,
+        "temp_kf": 0
+      },
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain",
+          "description": "light rain",
+          "icon": "10n"
+        }
+      ],
+      "clouds": { "all": 96 },
+      "wind": { "speed": 3, "deg": 309, "gust": 4.14 },
+      "visibility": 10000,
+      "pop": 0.92,
+      "rain": { "3h": 0.6 },
+      "sys": { "pod": "n" },
+      "dt_txt": "2025-12-11 000000"
+    }
+  ],
+  "city": {
+    "id": 1229554,
+    "name": "Puliyadikuda",
+    "coord": { "lat": 7.7249, "lon": 81.6967 },
+    "country": "LK",
+    "population": 0,
+    "timezone": 19800,
+    "sunrise": 1765326934,
+    "sunset": 1765368994
+  }
+}
